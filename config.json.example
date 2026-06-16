@@ -1,0 +1,7 @@
+{
+  "region": "eu",
+  "api_key": "your_tuya_api_key",
+  "api_secret": "your_tuya_api_secret",
+  "device_id": "your_lock_device_id",
+  "passcode": ""
+}
